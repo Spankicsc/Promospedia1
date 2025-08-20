@@ -1,0 +1,13 @@
+﻿attached_assets/
+client/node_modules/
+server/node_modules/
+*.psd
+*.tif
+*.tiff
+*.zip
+*.rar
+*.7z
+*.mp4
+*.mov
+*.avi
+*.wav

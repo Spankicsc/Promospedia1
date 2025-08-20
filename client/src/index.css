@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Righteous:wght@400&family=Bungee:wght@400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0 0% 100%);
+  --foreground: hsl(0 0% 0%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(0 0% 0%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(0 0% 0%);
+  --primary: hsl(51 100% 50%);
+  --primary-foreground: hsl(0 0% 0%);
+  --secondary: hsl(0 0% 0%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(0 0% 96%);
+  --muted-foreground: hsl(0 0% 45%);
+  --accent: hsl(51 100% 95%);
+  --accent-foreground: hsl(0 0% 0%);
+  --destructive: hsl(0 84% 60%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(0 0% 90%);
+  --input: hsl(0 0% 96%);
+  --ring: hsl(51 100% 50%);
+  
+  --promo-yellow: hsl(51 100% 50%);
+  --promo-black: hsl(0 0% 0%);
+  --promo-cream: hsl(55 100% 95%);
+  --promo-gray: hsl(0 0% 96%);
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'Fira Code', monospace;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: hsl(0 0% 0%);
+  --foreground: hsl(0 0% 100%);
+  --card: hsl(0 0% 5%);
+  --card-foreground: hsl(0 0% 100%);
+  --popover: hsl(0 0% 0%);
+  --popover-foreground: hsl(0 0% 100%);
+  --primary: hsl(51 100% 50%);
+  --primary-foreground: hsl(0 0% 0%);
+  --secondary: hsl(0 0% 10%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(0 0% 10%);
+  --muted-foreground: hsl(0 0% 65%);
+  --accent: hsl(51 100% 10%);
+  --accent-foreground: hsl(51 100% 50%);
+  --destructive: hsl(0 84% 60%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(0 0% 15%);
+  --input: hsl(0 0% 10%);
+  --ring: hsl(51 100% 50%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply antialiased text-foreground;
+    font-family: 'Fredoka One', cursive;
+    background: url('/attached_assets/IMG_7046_1755142644431.PNG') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Righteous', cursive;
+  }
+
+  .nostalgia-text {
+    font-family: 'Bungee', cursive;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  /* Splat button styles */
+  .btn-splat {
+    position: relative;
+    background: var(--promo-yellow);
+    color: var(--promo-black);
+    border: 3px solid var(--promo-black);
+    border-radius: 0;
+    transform: rotate(-2deg);
+    transition: all 0.2s ease;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 4px 4px 0px var(--promo-black);
+  }
+
+  .btn-splat:hover {
+    transform: rotate(0deg) scale(1.05);
+    box-shadow: 6px 6px 0px var(--promo-black);
+    background: #fff200;
+  }
+
+  .btn-splat:active {
+    transform: rotate(-1deg) scale(0.98);
+    box-shadow: 2px 2px 0px var(--promo-black);
+  }
+
+  /* Card splat styles */
+  .card-splat {
+    background: var(--promo-yellow);
+    border: 3px solid var(--promo-black);
+    border-radius: 0;
+    transform: rotate(-1deg);
+    box-shadow: 5px 5px 0px var(--promo-black);
+    transition: all 0.3s ease;
+  }
+
+  .card-splat:hover {
+    transform: rotate(0deg) scale(1.02);
+    box-shadow: 8px 8px 0px var(--promo-black);
+  }
+}
+
+@layer utilities {
+  .text-promo-yellow {
+    color: var(--promo-yellow);
+  }
+  
+  .text-promo-black {
+    color: var(--promo-black);
+  }
+  
+  .bg-promo-yellow {
+    background-color: var(--promo-yellow);
+  }
+  
+  .bg-promo-black {
+    background-color: var(--promo-black);
+  }
+  
+  .bg-promo-cream {
+    background-color: var(--promo-cream);
+  }
+  
+  .bg-promo-gray {
+    background-color: var(--promo-gray);
+  }
+  
+  .border-promo-yellow {
+    border-color: var(--promo-yellow);
+  }
+  
+  .hover\:bg-promo-yellow:hover {
+    background-color: var(--promo-yellow);
+  }
+  
+  .hover\:text-promo-black:hover {
+    color: var(--promo-black);
+  }
+}

@@ -1,0 +1,8 @@
+﻿run = "bash scripts/replit-run.sh"
+language = "nodejs"
+
+[env]
+PORT = "5000"
+
+[interpreter]
+command = ["bash","-lc"]
